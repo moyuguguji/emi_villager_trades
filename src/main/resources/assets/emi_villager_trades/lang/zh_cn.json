@@ -1,0 +1,41 @@
+{
+  "emi.category.emi_villager_trades.villager_trades": "村民交易",
+  "emi.category.emi_villager_trades.wandering_trader": "流浪商人交易",
+
+  "emi_villager_trades.tier.common": "普通",
+  "emi_villager_trades.tier.rare": "稀有",
+  "emi_villager_trades.tier.generic": "等级 %s",
+
+  "emi_villager_trades.villager_type.plains": "平原",
+  "emi_villager_trades.villager_type.desert": "沙漠",
+  "emi_villager_trades.villager_type.jungle": "丛林",
+  "emi_villager_trades.villager_type.savanna": "热带草原",
+  "emi_villager_trades.villager_type.snow": "雪地",
+  "emi_villager_trades.villager_type.swamp": "沼泽",
+  "emi_villager_trades.villager_type.taiga": "针叶林",
+
+  "emi_villager_trades.badge.uses": "%s次",
+  "emi_villager_trades.badge.xp": "+%s 经验",
+
+  "emi_villager_trades.tooltip.profession": "职业：%s",
+  "emi_villager_trades.tooltip.level": "交易等级：%s（%s）",
+  "emi_villager_trades.tooltip.tier": "交易池：%s",
+  "emi_villager_trades.tooltip.biome": "限定群系村民：%s",
+  "emi_villager_trades.tooltip.price_range": "绿宝石价格区间：%s",
+  "emi_villager_trades.tooltip.max_uses": "最大交易次数：%s",
+  "emi_villager_trades.tooltip.villager_xp": "村民获得经验：+%s",
+  "emi_villager_trades.tooltip.price_multiplier": "价格波动乘数：%s",
+  "emi_villager_trades.tooltip.workstation": "职业工作站（%s）",
+  "emi_villager_trades.tooltip.trader_entity": "交易实体（%s）",
+  "emi_villager_trades.tooltip.map_structure": "目标结构：%s",
+
+  "emi_villager_trades.tooltip.special.enchanted_book": "附魔等级与绿宝石价格随机",
+  "emi_villager_trades.tooltip.special.enchanted_item": "附带随机附魔",
+  "emi_villager_trades.tooltip.special.tipped_arrow": "随机可酿造药水效果",
+  "emi_villager_trades.tooltip.special.treasure_map": "指向附近目标结构的探险家地图",
+  "emi_villager_trades.tooltip.special.treasure_map_target": "探险家地图目标结构：%s",
+  "emi_villager_trades.tooltip.special.dyed_armor": "附带随机皮革染色",
+  "emi_villager_trades.tooltip.special.suspicious_stew": "附带特定迷之炖菜效果",
+  "emi_villager_trades.tooltip.special.dimension": "仅限维度：%s",
+  "emi_villager_trades.tooltip.special.modded": "模组自定义交易项"
+}

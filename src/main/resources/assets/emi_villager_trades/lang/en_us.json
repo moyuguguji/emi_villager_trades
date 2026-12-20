@@ -1,0 +1,41 @@
+{
+  "emi.category.emi_villager_trades.villager_trades": "Villager Trades",
+  "emi.category.emi_villager_trades.wandering_trader": "Wandering Trader",
+
+  "emi_villager_trades.tier.common": "Common",
+  "emi_villager_trades.tier.rare": "Rare",
+  "emi_villager_trades.tier.generic": "Lv.%s",
+
+  "emi_villager_trades.villager_type.plains": "Plains",
+  "emi_villager_trades.villager_type.desert": "Desert",
+  "emi_villager_trades.villager_type.jungle": "Jungle",
+  "emi_villager_trades.villager_type.savanna": "Savanna",
+  "emi_villager_trades.villager_type.snow": "Snowy",
+  "emi_villager_trades.villager_type.swamp": "Swamp",
+  "emi_villager_trades.villager_type.taiga": "Taiga",
+
+  "emi_villager_trades.badge.uses": "%sx",
+  "emi_villager_trades.badge.xp": "+%s XP",
+
+  "emi_villager_trades.tooltip.profession": "Profession: %s",
+  "emi_villager_trades.tooltip.level": "Level %s (%s)",
+  "emi_villager_trades.tooltip.tier": "Pool: %s",
+  "emi_villager_trades.tooltip.biome": "Villager Biome: %s",
+  "emi_villager_trades.tooltip.price_range": "Emerald Cost Range: %s",
+  "emi_villager_trades.tooltip.max_uses": "Max Uses: %s",
+  "emi_villager_trades.tooltip.villager_xp": "Villager XP: +%s",
+  "emi_villager_trades.tooltip.price_multiplier": "Price Multiplier: %s",
+  "emi_villager_trades.tooltip.workstation": "Job Site Block (%s)",
+  "emi_villager_trades.tooltip.trader_entity": "Trader (%s)",
+  "emi_villager_trades.tooltip.map_structure": "Structure: %s",
+
+  "emi_villager_trades.tooltip.special.enchanted_book": "Random enchantment level and emerald price",
+  "emi_villager_trades.tooltip.special.enchanted_item": "Sold with random enchantments",
+  "emi_villager_trades.tooltip.special.tipped_arrow": "Random brewable potion effect",
+  "emi_villager_trades.tooltip.special.treasure_map": "Explorer map pointing to a nearby structure",
+  "emi_villager_trades.tooltip.special.treasure_map_target": "Explorer map target: %s",
+  "emi_villager_trades.tooltip.special.dyed_armor": "Sold with random leather dye color",
+  "emi_villager_trades.tooltip.special.suspicious_stew": "Contains a specific stew effect",
+  "emi_villager_trades.tooltip.special.dimension": "Dimension only: %s",
+  "emi_villager_trades.tooltip.special.modded": "Custom modded trade listing"
+}

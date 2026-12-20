@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.emivillagertrades.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DyedArmorForEmeraldsAccessor",
+    "EmeraldForItemsAccessor",
+    "EmeraldsForVillagerTypeItemAccessor",
+    "EnchantBookForEmeraldsAccessor",
+    "EnchantedItemForEmeraldsAccessor",
+    "ItemsAndEmeraldsToItemsAccessor",
+    "ItemsForEmeraldsAccessor",
+    "SuspiciousStewForEmeraldAccessor",
+    "TippedArrowForItemsAndEmeraldsAccessor",
+    "TreasureMapForEmeraldsAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
