@@ -6,7 +6,7 @@
 
 ## 中文简介
 
-适用于 **Minecraft 1.21.1 (NeoForge 21.1.267)** 的 **EMI** 附属模组，直接在 EMI 中展示村民与流浪商人的交易配方。
+适用于 **Minecraft 1.21.1 (NeoForge 21.1.267)** 的 **[EMI](https://modrinth.com/mod/emi)** 附属模组，直接在 EMI 中展示村民与流浪商人的交易配方。
 
 ### 主要功能
 - **完整的原版与模组交易覆盖**：
@@ -37,7 +37,7 @@
 
 ## English
 
-An **EMI** addon mod for **Minecraft 1.21.1** (**NeoForge 21.1.267**) that displays Villager and Wandering Trader trade offers directly inside EMI.
+An **[EMI](https://modrinth.com/mod/emi)** addon mod for **Minecraft 1.21.1** (**NeoForge 21.1.267**) that displays Villager and Wandering Trader trade offers directly inside EMI.
 
 ### Features
 
